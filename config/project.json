@@ -1,7 +1,9 @@
 {
   "project": "blender-3d-character",
-  "character": "Elio (proposed, not approved)",
+  "character": "Elio — The Celestial Gentleman (Concept A owner-selected)",
   "active_gate": "G0",
+  "g0_status": "OWNER_REPORTED_COMPLETE_EVIDENCE_PENDING",
+  "g1_status": "CONCEPT_SELECTED_REFERENCE_DRAFTS_NOT_APPROVED",
   "implemented_gates": [
     "G0"
   ],

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "character": "Elio — The Celestial Gentleman",
+  "status": "G1_DRAFT",
+  "note": "AI-generated concept images, not actual Blender renders or calibrated orthographic data. Only master concept selected by owner.",
+  "files": [
+    {
+      "path": "assets/elio/00_master_concept/elio_concept_A.png",
+      "status": "OWNER_APPROVED_CONCEPT",
+      "sha256": "f4180db8b9bef444450305e169ce5ea43e6317642a2454d8cf386dd83274f48b",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "path": "assets/elio/01_reference_drafts/combined_candidate_04.png",
+      "status": "PREFERRED_DRAFT_NOT_APPROVED",
+      "sha256": "da5668106c0a0e67e9d0336aecc7eb02295a12453308e3a6f09adcdd8711a5a0",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "assets/elio/01_reference_drafts/alternates/combined_candidate_01.png",
+      "status": "ALTERNATE_NOT_FOR_MODELING",
+      "sha256": "3f33669ecfaa797dc2dcf684811d601ae61b8bf64e12c58f6148a02475302d7c",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "assets/elio/01_reference_drafts/alternates/combined_candidate_02.png",
+      "status": "ALTERNATE_NOT_FOR_MODELING",
+      "sha256": "8f5e4c1e7781eb1b43ff4bac7eb610c04b6cb3e754026e7b1f67dd1765b43c1b",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "assets/elio/01_reference_drafts/alternates/combined_candidate_03.png",
+      "status": "ALTERNATE_NOT_FOR_MODELING",
+      "sha256": "ae4ddd42be5501355182402e3f596da73d065e4dd2db36e51a14a37419eabbe8",
+      "width": 1536,
+      "height": 1024
+    }
+  ]
+}
