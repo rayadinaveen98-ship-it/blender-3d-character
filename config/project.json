@@ -1,0 +1,12 @@
+{
+  "project": "blender-3d-character",
+  "character": "Elio (proposed, not approved)",
+  "active_gate": "G0",
+  "implemented_gates": [
+    "G0"
+  ],
+  "approved_gates": [],
+  "budget_inr": 0,
+  "preferred_blender": "4.5 LTS",
+  "automatic_gate_advance": false
+}
