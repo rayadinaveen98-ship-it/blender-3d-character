@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "files": [
+    {
+      "path": "assets/elio/02_art_direction/overview_candidate_01.png",
+      "sha256": "73ec06b6e34e95150195a40e4d45e5bfc6b5fd88a4e831b4a96a5076379507d3",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "status": "DRAFT_ART_DIRECTION_ONLY"
+    },
+    {
+      "path": "assets/elio/02_art_direction/overview_candidate_02.png",
+      "sha256": "f50d026166fc4e30eafbd79b516ff9f340cb4be28c6d468392866bb5e588e0d8",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "status": "DRAFT_ART_DIRECTION_ONLY"
+    },
+    {
+      "path": "assets/elio/00_master_concept/details/master_three_quarter_crop.png",
+      "sha256": "047d832ebe4252e2f0207580bdb63c81e0ec260388b7c994ab8408be184bb516",
+      "dimensions": [
+        410,
+        351
+      ],
+      "status": "MASTER_DERIVED_CROP_NOT_ORTHOGRAPHIC"
+    },
+    {
+      "path": "assets/elio/00_master_concept/details/master_face_closeup_crop.png",
+      "sha256": "de7eed55e1cf4693de7f22cfe9a510dbc180487430d0ddbd976771f0fc55d7a4",
+      "dimensions": [
+        415,
+        252
+      ],
+      "status": "MASTER_DERIVED_CROP_NOT_ORTHOGRAPHIC"
+    }
+  ],
+  "note": "Addendum to v01. Draft overview boards are not calibrated modeling guides; crops preserve original pixels only.",
+  "import_status": "BINARY_TRANSFER_PENDING; full cumulative elio-reference-pack-v02.zip in chat. Do not start G2.",
+  "review": {
+    "result": "HOLD",
+    "reason": "Generated overview images instead of requested dedicated facial sheets. Small head panels and inconsistent landmarks cannot serve as calibrated orthographic guides. Printed values unverified.",
+    "next": "Create standalone neutral front and left/right profile and three-quarter head views, matching master identity. Separate clean anatomy from groomed facial look. Require shared scale and validate crown, chin, eyes, nose and mouth landmarks before approval. Do not generate more overview collages."
+  }
+}
